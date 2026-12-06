@@ -4,4 +4,4 @@ A modern browser-based calculator with graphing, equation solving, and scientifi
 
 ## Live Demo
 
-[Launch SoanCalculator](link)
+[Launch SoanCalculator](https://samyak-soft.github.io/SoanCalculator/)
